@@ -1,0 +1,25 @@
+{
+	"name": "@wrikka/command-palette",
+	"version": "0.0.1",
+	"type": "module",
+	"private": true,
+	"sideEffects": false,
+	"description": "Wrikka Command Palette — Raycast-style global launcher (floating NSH panel, fuzzy commands + file index) over the palette-native nshm crate in ext/",
+	"scripts": {
+		"dev": "nsh dev",
+		"build": "nsh package",
+		"typecheck": "vp lint --type-aware --type-check",
+		"lint": "nsh check",
+		"format": "cargo fmt --manifest-path ext/palette-native/Cargo.toml",
+		"test": "cargo test --manifest-path ext/palette-native/Cargo.toml",
+		"check": "nsh check",
+		"verify": "bun run check",
+		"ci": "bun run verify",
+		"scan": "echo 'native-only — ast-grep lanes target the TypeScript workspaces'",
+		"clean": "rm -rf .nsh target ext/palette-native/target"
+	},
+	"devDependencies": {
+		"oxlint-tsgolint": "7.0.2008",
+		"vite-plus": "1.8.0"
+	}
+}
