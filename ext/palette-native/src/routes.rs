@@ -70,7 +70,9 @@ fn open_url(args: &Value) -> Result<Value, String> {
 fn file_index(args: &Value) -> Result<Value, String> {
 	let root = args["root"].as_str().unwrap_or("");
 	let root = if root.is_empty() {
-		std::env::var("USERPROFILE").or_else(|_| std::env::var("HOME"))?
+		std::env::var("USERPROFILE")
+			.or_else(|_| std::env::var("HOME"))
+			.map_err(|e| format!("env: {e}"))?
 	} else {
 		root.to_string()
 	};

@@ -3,7 +3,7 @@
 	"id": "com.wrikka.command-palette",
 	"version": "0.0.1",
 	"build": 1,
-	"nsh": ">=0.9",
+	"nsh": ">=0.7",
 	"capabilities": {
 		"application": true,
 		"windows": true
