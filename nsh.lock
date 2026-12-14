@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "palette-native",
+      "version": "0.1.0",
+      "path": "ext/palette-native",
+      "module": "palette-native"
+    }
+  ]
+}

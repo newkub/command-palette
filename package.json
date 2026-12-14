@@ -7,7 +7,7 @@
 	"description": "Wrikka Command Palette — Raycast-style global launcher (floating NSH panel, fuzzy commands + file index) over the palette-native nshm crate in ext/",
 	"scripts": {
 		"dev": "nsh dev",
-		"build": "nsh package",
+		"build": "nsh build",
 		"typecheck": "vp lint --type-aware --type-check",
 		"lint": "nsh check",
 		"format": "cargo fmt --manifest-path ext/palette-native/Cargo.toml",

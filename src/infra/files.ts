@@ -17,11 +17,11 @@ export interface FileEntryLite {
 const INDEX_CAP = 30_000;
 
 async function roots(): Promise<string[]> {
-	const extra = (Storage.get<string>("palette.roots") ?? "")
+	const extra = ((await Storage.getItem("palette.roots")) ?? "")
 		.split(/[;,]/)
 		.map((s) => s.trim())
 		.filter(Boolean);
-	const stored = Storage.get<string>("palette.home");
+	const stored = await Storage.getItem("palette.home");
 	const home = stored ?? (await sysInfo().then((i) => i.home).catch(() => ""));
 	return [home, ...extra].filter(Boolean);
 }
